@@ -1,0 +1,7 @@
+build/
+progress.txt
+*.exe
+*.obj
+*.o
+*.dll
+
